@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio website of Danial Taib, IT Student.">
+    <title>Danial Taib | Personal Portfolio</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23111111'/><text x='50' y='70' font-size='60' text-anchor='middle' fill='%23c9a66b' font-family='Arial' font-weight='bold'>D</text></svg>">
+
+    <!-- Preview bila link dikongsi (WhatsApp, LinkedIn, dll.) -->
+    <meta property="og:title" content="Danial Taib | Personal Portfolio">
+    <meta property="og:description" content="IT Student & Aspiring Developer. Explore my works, gallery and journey.">
+    <meta property="og:type" content="website">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">DANIAL<span>.</span></a>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#works">Works</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- HOME SECTION -->
+        <section class="hero section" id="home">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+                    <p class="small-heading">WELCOME TO MY PORTFOLIO</p>
+
+                    <h1>Hello, I'm <span>Danial Taib</span></h1>
+
+                    <h2>IT Student </h2>
+
+                    <p class="hero-description">
+                        I am a Computer Science student with an interest in
+                        technology, web development and creative digital solutions.
+                        Welcome to my personal portfolio.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#works" class="btn btn-primary">Explore My Works</a>
+                        <a href="#contact" class="btn btn-outline">Contact Me</a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img src="images/profile.jpg" alt="Portrait of Danial Taib">
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section class="about section" id="about">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="small-heading">GET TO KNOW ME</p>
+                    <h2>About <span>Me</span></h2>
+                    <p>A little introduction about myself, my education and my skills.</p>
+                </div>
+
+                <div class="about-intro">
+                    <h3>Who Am I?</h3>
+                    <p>
+                       My name is Muhammad Danial bin Muhammad Taib, and I am an Information Technology (IT) student at Universiti Teknikal Malaysia Melaka (UTeM). Originally from Muar, Johor, I am the youngest of three siblings.
+
+                       I have a profound passion for sports, videography, photography, video editing, and graphic design. These interests allow me to explore my creativity, express my artistic vision, and continuously develop my technical skills.
+
+                       Through this portfolio, I am delighted to showcase a collection of my creative works, including video editing projects and photography that reflect my passion, creativity, and dedication. Each piece represents an opportunity for me to transform ideas into meaningful visual experiences while continuously challenging myself to grow and improve as a creative individual.
+                    </p>
+                </div>
+
+                <div class="about-grid">
+
+                    <!-- EDUCATION -->
+                    <div class="info-card">
+                        <div class="card-icon">🎓</div>
+                        <h3>Education</h3>
+                        <h4>Kolej Matrikulasi Johor (KMJ)</h4>
+                        <p>Computer Science </p>
+                        <h4>
+                        <h4>Universiti Teknikal Malaysia Melaka (UTeM)</h4>
+                        <p>Computer Science (Computer Networking)</p>
+                        <span class="card-note">Current Education</span>
+                    </div>
+
+                    <!-- TECHNICAL SKILLS -->
+                    <div class="info-card">
+                        <div class="card-icon">💻</div>
+                        <h3>Technical Skills</h3>
+
+                        <div class="skill-item">
+                            <div class="skill-label">
+                                <span>PHOTOGRAPHY</span>
+                                <span>40%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress html-progress"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-label">
+                                <span>VIDEOGRAPHY</span>
+                                <span>30%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress css-progress"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-label">
+                                <span>EDITING</span>
+                                <span>25%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress js-progress"></div>
+                            </div>
+                        </div>
+
+                        <p class="card-note">Beginner-level skills</p>
+                    </div>
+
+                    <!-- SOFTWARE -->
+                    <div class="info-card">
+                        <div class="card-icon">🛠️</div>
+                        <h3>Tools &amp; Software</h3>
+
+                        <div class="tag-container">
+                            <span class="tag">Canva</span>
+                            <span class="tag">Microsoft Office</span>
+                            <span class="tag">Visual Studio Code</span>
+                            <span class="tag">Adobe Lightroom</span>
+                        </div>
+                    </div>
+
+                    <!-- ACHIEVEMENT -->
+                    <div class="info-card">
+                        <div class="card-icon">🏆</div>
+                        <h3>Achievement &amp; Experience</h3>
+                        <h4>Multimedia Committee Member</h4>
+                        <p>Kolej Matrikulasi Johor</p>
+                        <p class="card-description">
+                            Served as a member of the Multimedia Committee
+                            (AJK Multimedia), gaining experience in multimedia
+                            activities and teamwork.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- MY WORKS SECTION -->
+        <section class="works section" id="works">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="small-heading">WHAT I HAVE DONE</p>
+                    <h2>My <span>Works</span></h2>
+                    <p>A collection of my projects, learning activities and creative work.</p>
+                </div>
+
+                <div class="works-grid">
+
+                    <article class="work-card">
+                        <div class="work-image work-image-one">
+                            <span>PROJECT 01</span>
+                        </div>
+                        <div class="work-content">
+                            <p class="work-category">MULTIMEDIA</p>
+                            <h3>Cinematic Video Showcase</h3>
+                            <p>
+                                A collection of cinematic videos, creative edits and visual storytelling projects that demonstrate my passion for videography and video editing.
+                            </p>
+                            <span class="work-link">Capcut · Adobe Premiere Pro </span>
+                        </div>
+                    </article>
+
+                    <article class="work-card">
+                        <div class="work-image work-image-two">
+                            <span>PROJECT 02</span>
+                        </div>
+                        <div class="work-content">
+                            <p class="work-category">PHOTOGRAPHY</p>
+                            <h3>Photography Collection</h3>
+                            <p>
+                                A curated collection of photographs capturing meaningful moments, unique perspectives and creative compositions through my lens.
+                            </p>
+                            <span class="work-link">Canva · Lightroom</span>
+                        </div>
+                    </article>
+
+                    <article class="work-card">
+                        <div class="work-image work-image-three">
+                            <span>PROJECT 03</span>
+                        </div>
+                        <div class="work-content">
+                            <p class="work-category">COMPUTER NETWORKING</p>
+                            <h3>Networking Learning Project</h3>
+                            <p>
+                                A placeholder for my computer networking
+                                assignments, practical exercises or lab activities.
+                            </p>
+                            <span class="work-link">Computer Networking</span>
+                        </div>
+                    </article>
+
+                </div>
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- GALLERY SECTION -->
+        <section class="gallery section" id="gallery">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="small-heading">MY MOMENTS</p>
+                    <h2>My <span>Gallery</span></h2>
+                    <p>A visual collection of my activities, experiences and memories.</p>
+                </div>
+
+                <!-- FILTER BUTTONS -->
+                <div class="gallery-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="photo">Photography</button>
+                    <button class="filter-btn" data-filter="video">Videos</button>
+                </div>
+
+                <!-- GALLERY GRID -->
+                <div class="gallery-grid">
+
+                    <figure class="gallery-item tall" data-category="photo">
+                        <img src="images/gallery/photo2.jpeg" alt="Photography work 1" loading="lazy">
+                        <figcaption><small>Photography</small>Golden Hour</figcaption>
+                    </figure>
+
+                    <figure class="gallery-item" data-category="photo">
+                        <img src="images/gallery/photo1.jpeg" alt="Photography work 2" loading="lazy">
+                        <figcaption><small>Photography</small>City Lights</figcaption>
+                    </figure>
+
+                    <figure class="gallery-item" data-category="photo">
+                        <img src="images/gallery/photo3.jpeg" alt="Photography work 3" loading="lazy">
+                        <figcaption><small>Photography</small>Street Moments</figcaption>
+                    </figure>
+
+                    <figure class="gallery-item wide" data-category="video">
+                        <video src="images/gallery/video1.mp4" muted loop playsinline></video>
+                        <figcaption><small>Video</small>Short Film ▶</figcaption>
+                    </figure>
+
+                    <figure class="gallery-item wide" data-category="video">
+                        <video src="images/gallery/video2.mp4" muted loop playsinline></video>
+                        <figcaption><small>Video</small>Short Film ▶</figcaption>
+                    </figure>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section class="contact section" id="contact">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="small-heading">LET'S CONNECT</p>
+                    <h2>Contact <span>Me</span></h2>
+                    <p>Feel free to get in touch with me.</p>
+                </div>
+
+                <div class="contact-wrapper">
+
+                    <!-- CONTACT INFO -->
+                    <div class="contact-info">
+                        <h3>Have a project or opportunity in mind?</h3>
+                        <p>
+                            I am always interested in learning, collaborating
+                            and exploring new opportunities. Send me a message
+                            and I will get back to you.
+                        </p>
+
+                        <div class="contact-list">
+
+                            <a href="mailto:taibdanial5516@gmail.com" class="contact-item">
+                                <span class="contact-icon">✉️</span>
+                                <div>
+                                    <small>Email</small>
+                                    <p>taibdanial5516@gmail.com</p>
+                                </div>
+                            </a>
+
+                            <a href="https://www.instagram.com/mdnyy.t?fqnt=a3dwcTVjcTkybW0z&utm_source=qr" target="_blank" class="contact-item">
+                                <span class="contact-icon">📷</span>
+                                <div>
+                                    <small>Instagram</small>
+                                    <p>@mdnyy.t</p>
+                                </div>
+                            </a>
+
+                            <div class="contact-item">
+                                <span class="contact-icon">📍</span>
+                                <div>
+                                    <small>Location</small>
+                                    <p>Melaka, Malaysia</p>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- CONTACT FORM -->
+                    <form class="contact-form" id="contact-form">
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" placeholder="Your name" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" placeholder="you@example.com" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" placeholder="What is this about?" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="6" placeholder="Write your message here..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+
+                        <p class="form-status" id="form-status"></p>
+
+                    </form>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- LIGHTBOX (for gallery images) -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Close image">✕</button>
+        <img id="lightbox-img" src="" alt="">
+    </div>
+
+
+    <!-- BACK TO TOP BUTTON -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>© <span id="year"></span> Danial Taib. All Rights Reserved.</p>
+            <p>Designed with passion.</p>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
